@@ -1,0 +1,7 @@
+-- Superseded. The analysis now runs on five layered, named views.
+-- See sql/views.sql:
+--   v_risk_scored    a transparent score on every discharge
+--   v_risk_ranked    ranked into High / Medium / Low tiers
+--   v_tier_summary   the concentration finding + the risk gradient
+--   v_site_benchmark each hospital vs the 8.5% target
+--   v_reality_check  modeled site rate vs the real CIHI rate

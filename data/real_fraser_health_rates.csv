@@ -1,0 +1,20 @@
+# Real CIHI readmission data, "All Patients Readmitted to Hospital" indicator,
+# risk-adjusted rate per 100 population, 2024-2025.
+# Source: CIHI Your Health System / indicator pages.
+# https://www.cihi.ca/en/indicators/all-patients-readmitted-to-hospital
+level,name,real_rate_pct
+national,Canada,9.4
+province,British Columbia,9.9
+region,Fraser Health (overall),9.7
+site,Fraser Canyon,12.0
+site,Chilliwack General,10.8
+site,Ridge Meadows,10.4
+site,Surrey Memorial,10.4
+site,Peace Arch,10.1
+site,Mission Memorial,10.0
+site,Langley Memorial,9.7
+site,Abbotsford Regional,9.3
+site,Royal Columbian,9.2
+site,Burnaby,9.1
+site,Eagle Ridge,8.6
+site,Delta,8.4

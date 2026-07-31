@@ -1,0 +1,15 @@
+# raw + generated data (rebuildable from build_dataset.py)
+data/diabetic_data.csv
+data/IDS_mapping.csv
+data/readmission_fact.csv
+data/readmission_scored.csv
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# power bi temp
+*.pbix.tmp
